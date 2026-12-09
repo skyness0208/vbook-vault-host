@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "author": "Kho Tài Nguyên Cá Nhân",
+    "description": "Kho tài nguyên cá nhân vBook của skyness0208"
+  },
+  "data": [
+    {
+      "name": "Kho Tài Nguyên Cá Nhân",
+      "author": "skyness0208",
+      "path": "https://raw.githubusercontent.com/skyness0208/vbook-vault-host/main/plugin.zip",
+      "version": 43,
+      "source": "https://github.com",
+      "icon": "https://raw.githubusercontent.com/skyness0208/vbook-vault-host/main/icon.png",
+      "description": "Skin app, Skin reader, Giọng tts, Plugin, Ảnh nền, App, Tài liệu, Gif — hỗ trợ kho Private qua Cloudflare Worker.",
+      "type": "novel",
+      "locale": "vi_VN"
+    }
+  ]
+}
