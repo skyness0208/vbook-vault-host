@@ -8,7 +8,7 @@
       "name": "Kho Tài Nguyên Cá Nhân",
       "author": "skyness0208",
       "path": "https://raw.githubusercontent.com/skyness0208/vbook-vault-host/main/plugin.zip",
-      "version": 44,
+      "version": 45,
       "source": "https://github.com",
       "icon": "https://raw.githubusercontent.com/skyness0208/vbook-vault-host/main/icon.png",
       "description": "Skin app, Skin reader, Giọng tts, Plugin, Ảnh nền, App, Tài liệu, Gif, Sách — hỗ trợ kho Private qua Cloudflare Worker.",
